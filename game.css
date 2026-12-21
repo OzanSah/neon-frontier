@@ -9,3 +9,6 @@
 .confetti{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none}.confetti i{position:absolute;width:8px;height:13px;border-radius:2px;opacity:0;animation:confetti-burst 1.9s cubic-bezier(.12,.7,.3,1) forwards}.overlay .intro{position:relative;z-index:2}@keyframes confetti-burst{0%{opacity:0;transform:translate(-50%,-50%) scale(.25) rotate(0)}12%{opacity:1}70%{opacity:1;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy) - 35px)) rotate(var(--spin))}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy) + 90px)) rotate(var(--spin)) scale(.7)}}
 
 .hud .inner-shields strong{color:#ffce65;letter-spacing:.08em}.hud .inner-shields small{color:#a7925e}
+
+.hud .hook-energy{min-width:76px;gap:5px}.hud .hook-energy strong{color:#ad83ff}.energy-track{height:4px;background:#25243b;border-radius:3px;overflow:hidden}.energy-track i{display:block;height:100%;width:100%;background:#ad83ff;box-shadow:0 0 8px #ad83ff;transition:width .15s linear}.hud .power{min-width:150px}@media(max-width:650px){.hud .hook-energy{min-width:54px}.hud .hook-energy small{font-size:6px}.hud .hook-energy strong{font-size:9px}.hud .power{min-width:0}}
+@media(max-width:650px){.hud{flex-wrap:wrap;justify-content:flex-start;gap:8px}.hud .power{flex:1 1 100%;margin-left:0;text-align:left}}
